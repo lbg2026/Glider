@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- 顶部黑格：第2行第3列 -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M46.8,32.4 h14.4 v14.4 h-14.4 z" />
+
+    <!-- 中间黑格：第3行第4列 -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M61.2,46.8 h14.4 v14.4 h-14.4 z" />
+
+    <!-- 底部三格：第4行第2~4列（不再从第1列开始） -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M32.4,61.2 h43.2 v14.4 h-43.2 z" />
+
+</vector>

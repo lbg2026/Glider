@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- 白色底 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M0,0 h108 v108 h-108 z" />
+
+    <!-- 5×5 网格，每格 14.4dp，总范围 18~90 -->
+    <!-- 横线 6 条 -->
+    <path
+        android:strokeColor="#CCCCCC"
+        android:strokeWidth="1"
+        android:pathData="M18,18 h72 M18,32.4 h72 M18,46.8 h72 M18,61.2 h72 M18,75.6 h72 M18,90 h72" />
+
+    <!-- 竖线 6 条 -->
+    <path
+        android:strokeColor="#CCCCCC"
+        android:strokeWidth="1"
+        android:pathData="M18,18 v72 M32.4,18 v72 M46.8,18 v72 M61.2,18 v72 M75.6,18 v72 M90,18 v72" />
+
+</vector>

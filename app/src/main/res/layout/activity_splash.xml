@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0D1117">
+
+    <com.example.isobox.LifeView
+        android:id="@+id/lifeView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|center_horizontal"
+        android:layout_marginBottom="40dp"
+        android:text="吾爱破解 · 看雪论坛 · 安全客 · 安全内参 · 先知社区 · 漏洞盒子 · FreeBuf"
+        android:textColor="#8B949E"
+        android:textSize="11sp" />
+
+</FrameLayout>
