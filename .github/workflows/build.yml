@@ -24,19 +24,20 @@ jobs:
       - name: 配置 Gradle 缓存
         uses: gradle/actions/setup-gradle@v4
 
-      - name: 编译 Debug APK
+      - name: 编译正式版 APK
         run: |
           chmod -R +x gradlew gradlew.bat gradle/
-          ./gradlew assembleDebug --no-daemon
+          ./gradlew assembleRelease --no-daemon
 
       - name: 上传到 Releases
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: nightly
-          name: 每日构建
-          body: 自动构建，非正式版，仅供测试。
-          files: app/build/outputs/apk/debug/*.apk
-          prerelease: true
-          makeLatest: false
+          tag_name: v1.0.0-${{ github.run_number }}
+          name: 正式版构建 ${{ github.run_number }}
+          body: |
+            正式版构建，可直接安装。
+          files: app/build/outputs/apk/release/*.apk
+          prerelease: false
+          makeLatest: true
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
